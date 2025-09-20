@@ -1,0 +1,14 @@
+.body {
+      background: #f8f9fa;
+    }
+    .quiz-container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .hide {
+      display: none;
+    }

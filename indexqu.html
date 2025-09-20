@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUIZ APP</title>
+    <link rel="stylesheet" href="# stylequ.css">
+</head>
+<body>
+  <div id="landing" class="quiz-container text-center">
+    <h1 class="mb-3">Welcome to the Quiz!</h1>
+    <p class="mb-3">Test your knowledge with this fun quiz. Click below to start.</p>
+    <p id="lastScore" class="fw-bold text-success"></p>
+    <button class="btn btn-primary" onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <div id="quiz" class="quiz-container hide">
+    <h3 id="question"></h3>
+    <div id="options" class="list-group my-3"></div>
+    <button class="btn btn-secondary" onclick="nextQuestion()">Next</button>
+  </div>
+
+  
+  <div id="result" class="quiz-container text-center hide">
+    <h2>Your Score: <span id="score"></span></h2>
+    <button class="btn btn-success" onclick="restartQuiz()">Play Again</button>
+  </div>
+  <SCript src="scriptqu.js"></SCript>
+</body>
+</html>
